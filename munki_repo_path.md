@@ -1,0 +1,1 @@
+This needs to point to either a local or mounted Munki repo where the Munki `pkgs` and `pkgsinfo` directories are located. 
